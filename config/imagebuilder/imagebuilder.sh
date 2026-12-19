@@ -73,7 +73,7 @@ download_imagebuilder() {
     else
         download_url="downloads.openwrt.org"
     fi
-    download_file="https://${download_url}/releases/${op_branch}/targets/armsr/armv8/${op_sourse}-imagebuilder-${op_branch}-armsr-armv8.Linux-x86_64.tar.zst"
+    download_file="https://downloads.openwrt.org/releases/25.12.6/targets/armsr/armv8/openwrt-imagebuilder-25.12.6-armsr-armv8.Linux-x86_64.tar.zst" # Manually added download source
     curl -fsSOL ${download_file}
     [[ "${?}" -eq "0" ]] || error_msg "Failed to download: [ ${download_file} ]"
 
